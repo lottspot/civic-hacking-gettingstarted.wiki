@@ -6,8 +6,8 @@
 4. Push the working branch to GitHub
 5. Open a Pull Request against the master branch
 6. Teammate reviews the PR
-  * If review approved, teammate merges PR
-  * If changes requested, return to step 3
+   * If review approved, teammate merges PR
+   * If changes requested, return to step 3
 
 ## Issues Workflow
 
