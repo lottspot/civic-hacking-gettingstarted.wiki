@@ -17,6 +17,11 @@ Every issue must be labeled with one of each of the following types of label:
 - component: What component of the project is this work being done for
 - status: What is the current status of this work
 
+#### Project components
+
+- section: Applied to any task which only involves constructing a section of a document
+- demo: Applied to any task which involves constructing a demo and its related document section
+
 #### Work status workflow
 
 ```
