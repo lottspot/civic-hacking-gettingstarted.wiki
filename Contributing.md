@@ -31,7 +31,7 @@ in progress ←→ blocked ─────┤
  ↓↑                         │
 awaiting review ────────────┤
  ↓                          ↓
-completed                rejected
+completed                abandoned
 ```
 
 #### Work status definitions
@@ -46,4 +46,4 @@ Open states
 Closed states
 
 - completed: The reviewer has approved of the work and it has been merged. The reviewer is responsible for merging the work, closing the issue, and applying the "completed" tag to the closed issue.
-- rejected: Work on this issue cannot or will not be completed. The team member closing the issue is responsible for applying this tag.
+- abandoned: Work on this issue cannot or will not be completed. The team member closing the issue is responsible for applying this tag.
